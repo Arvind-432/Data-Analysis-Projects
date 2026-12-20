@@ -148,9 +148,14 @@ This project demonstrates how exploratory data analysis can be used to investiga
 
 Aspiring Data Analyst | Python | Data Analytics | Exploratory Data Analysis
 
-- GitHub: [@Arvind-432](https://github.com/Arvind-432)
 - Project Repository: [Data Analysis Projects](https://github.com/Arvind-432/Data-Analysis-Projects/tree/main/EDA_Impact_of_AI_in_Edication)
 
+[![GitHub](https://img.shields.io/badge/GitHub-Arvind--432-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arvind-432)
+[![Instagram](https://img.shields.io/badge/Instagram-arvind.0825-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/arvind.0825)
+
+---
+
+<div align="center">
 ---
 
 \<p align="center">
