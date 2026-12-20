@@ -2,8 +2,6 @@
 
 ### Exploratory Data Analysis (EDA) | Python | Data Analytics
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-Exploratory%20Data%20Analysis-blue?style=for-the-badge](https://img.shields.io/badge/Project-Exploratory%20Data%20Analysis-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Domain-Education%20%7C%20AI-purple?style=for-the-badge](https://img.shields.io/badge/Domain-Education%20%7C%20AI-purple?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge](https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)" /> \</p>
-
 ---
 
 ## 📌 Project Overview
