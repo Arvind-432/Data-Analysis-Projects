@@ -85,7 +85,7 @@ Data-Analysis-Projects/
 
 <div align="center">
 
-### 👤 Arvind
+### 👤 Arvind Kumar MBA Business Analytics Chandigarh University Uttar Pradesh
 
 [![GitHub](https://img.shields.io/badge/GitHub-Arvind--432-181717?style=for-the-badge&logo=github)](https://github.com/Arvind-432)
 
