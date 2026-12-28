@@ -25,7 +25,7 @@ The dashboard combines match-level data and ball-by-ball data. Custom **DAX meas
 
 ## 🖼️ Dashboard Preview
 
-![IPL Dashboard Preview] <img src="IPL%20Dashboard/dashboard-preview.png" width="90%" alt="IPL dashboard preview"/>
+<img src="IPL%20Dashboard/dashboard-preview.png" width="90%" alt="IPL dashboard preview"/>
 
 <p align="center"><i>The dashboard filtered to the 2008 season</i></p>
 
